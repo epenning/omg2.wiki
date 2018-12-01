@@ -13,5 +13,16 @@ https://store.unity.com/download?ref=personal
 
 ### GitHub
 
-* Create an account on the site you're on right now (GitHub)
-* Download GitHub for Desktop https://desktop.github.com/
+1. Create an account on the site you're on right now (GitHub)
+2. Download GitHub for Desktop https://desktop.github.com/
+
+### Get the project
+
+* TODO
+
+### Run the project
+
+1. Run Unity
+2. Skip the "Sign into your Unity ID" step
+3. Choose "Open" at the top right
+4. Find and open your project folder
